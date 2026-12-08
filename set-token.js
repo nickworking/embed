@@ -3201,6 +3201,19 @@
   background: #edf5f1 !important;
   color: #08120f;
 }
+.sp-set-token .site-shell > section.distribution-feature .distribution-number > span,
+.sp-set-token .site-shell > section.distribution-feature .distribution-number p,
+.sp-set-token .site-shell > section.distribution-feature .distribution-copy h2,
+.sp-set-token .site-shell > section.distribution-feature .distribution-points strong,
+.sp-set-token .site-shell > section.presale .presale-head h2,
+.sp-set-token .site-shell > section.presale .status-chip,
+.sp-set-token .site-shell > section.presale .presale-details dd,
+.sp-set-token .site-shell > section.presale .sale-price-comparison > div:not(.official-price):not(.price-move) strong,
+.sp-set-token .site-shell > section.presale .purchase-steps span,
+.sp-set-token .site-shell > section.airdrop .airdrop-copy h2,
+.sp-set-token .site-shell > section.airdrop .airdrop-copy .button-outline {
+  color: #08120f;
+}
 .sp-set-token .distribution-number {
   border-color: #c9d9d3;
 }
