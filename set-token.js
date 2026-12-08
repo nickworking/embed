@@ -35,7 +35,7 @@
 }
 .sp-set-token {
   margin: 0;
-  background: var(--ink);
+  background: transparent;
   color: var(--text);
   font-family: 'Inter', sans-serif;
 }
@@ -69,7 +69,7 @@
 .sp-set-token .site-shell {
   min-height: 100vh;
   overflow: hidden;
-  background: var(--ink);
+  background: transparent;
 }
 .sp-set-token .topbar {
   position: absolute;
@@ -471,12 +471,12 @@
 .sp-set-token .token-benefit {
   position: absolute;
   display: grid;
-  grid-template-columns: 38px 1fr;
-  gap: 3px 10px;
-  width: 154px;
-  padding: 10px 11px;
+  grid-template-columns: 48px 1fr;
+  gap: 4px 14px;
+  width: 200px;
+  padding: 14px 15px;
   border: 1px solid rgba(148, 255, 211, 0.14);
-  border-radius: 12px;
+  border-radius: 14px;
   background: rgba(7, 20, 16, 0.78);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
   text-align: left;
@@ -486,16 +486,16 @@
   display: grid;
   place-items: center;
   grid-row: 1 / 3;
-  width: 38px;
-  height: 38px;
+  width: 48px;
+  height: 48px;
   margin: 0;
   border: 1px solid rgba(25, 245, 139, 0.25);
-  border-radius: 10px;
+  border-radius: 12px;
   color: var(--green);
   background: rgba(25, 245, 139, 0.055);
 }
 .sp-set-token .token-benefit svg {
-  width: 18px;
+  width: 23px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -506,7 +506,7 @@
   display: block;
   color: #eef5f2;
   align-self: end;
-  font: 600 9px/1.2 'Inter';
+  font: 600 11px/1.25 'Inter';
   letter-spacing: -0.02em;
 }
 .sp-set-token .token-benefit small {
@@ -514,7 +514,7 @@
   max-width: none;
   margin: 0;
   color: #8fa29c;
-  font: 400 7px/1.35 'Inter';
+  font: 400 8px/1.4 'Inter';
 }
 .sp-set-token .token-benefit-fee-sharing {
   top: 24%;
@@ -2491,7 +2491,7 @@
   .sp-set-token .token-benefit-buyback {
     position: static;
     display: grid;
-    grid-template-columns: 38px 1fr;
+    grid-template-columns: 44px 1fr;
     gap: 3px 10px;
     width: auto;
     min-width: 0;
@@ -2507,17 +2507,17 @@
   }
   .sp-set-token .token-benefit > span {
     grid-row: 1 / 3;
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
     margin: 0;
   }
   .sp-set-token .token-benefit svg {
-    width: 18px;
+    width: 20px;
   }
   .sp-set-token .token-benefit strong {
     align-self: end;
     overflow: hidden;
-    font-size: 9px;
+    font-size: 10px;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
@@ -2525,7 +2525,7 @@
     max-width: none;
     margin: 0;
     overflow: hidden;
-    font-size: 7px;
+    font-size: 8px;
     text-overflow: ellipsis;
     white-space: nowrap;
   }
