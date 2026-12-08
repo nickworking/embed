@@ -295,10 +295,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at 73% 42%, rgba(25, 245, 139, 0.15), transparent 29%),
-    radial-gradient(circle at 10% 12%, rgba(21, 94, 75, 0.16), transparent 30%),
-    linear-gradient(110deg, rgba(255, 255, 255, 0.018), transparent 44%);
+  background: radial-gradient(circle at 73% 42%, rgba(25, 245, 139, 0.15), transparent 29%);
   pointer-events: none;
 }
 .sp-set-token .hero-orbit {
