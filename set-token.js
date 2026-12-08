@@ -3100,13 +3100,6 @@
   border-bottom: 0 !important;
 }
 
-/* Three specified shade sections for reading rhythm. */
-.sp-set-token .distribution-feature,
-.sp-set-token .presale,
-.sp-set-token .airdrop {
-  background: #12352c !important;
-}
-
 /* Harmonize sections that originally used pale panels with Webflow's dark canvas. */
 .sp-set-token .distribution-feature,
 .sp-set-token .presale,
@@ -3196,6 +3189,108 @@
 .sp-set-token .airdrop-node strong,
 .sp-set-token .airdrop-audience strong {
   color: var(--text);
+}
+
+/* Restore the three Figma light sections exactly; their embedded calculator stays dark. */
+.sp-set-token .distribution-feature {
+  background: #eef6f2 !important;
+  color: #08120f;
+}
+.sp-set-token .presale,
+.sp-set-token .airdrop {
+  background: #edf5f1 !important;
+  color: #08120f;
+}
+.sp-set-token .distribution-number {
+  border-color: #c9d9d3;
+}
+.sp-set-token .distribution-number > strong {
+  color: #0ba965;
+}
+.sp-set-token .distribution-copy .eyebrow,
+.sp-set-token .distribution-points span {
+  color: #0a9d5e;
+}
+.sp-set-token .distribution-copy > p {
+  color: #52645f;
+}
+.sp-set-token .distribution-points > div {
+  border-color: #b8cbc4;
+}
+.sp-set-token .distribution-points p {
+  color: #657873;
+}
+.sp-set-token .presale .eyebrow,
+.sp-set-token .airdrop .eyebrow,
+.sp-set-token .airdrop-node span,
+.sp-set-token .airdrop-audience span {
+  color: #098e57;
+}
+.sp-set-token .presale-head {
+  border-color: #c9d8d2;
+}
+.sp-set-token .status-chip,
+.sp-set-token .sale-price-comparison,
+.sp-set-token .price-move {
+  border-color: #b8ccc4;
+}
+.sp-set-token .presale-details > p,
+.sp-set-token .airdrop-copy > p {
+  color: #52645e;
+}
+.sp-set-token .presale-details dl,
+.sp-set-token .presale-details dl div {
+  border-color: #c5d6cf;
+}
+.sp-set-token .presale-details dt,
+.sp-set-token .sale-price-comparison span,
+.sp-set-token .sale-price-comparison small {
+  color: #667872;
+}
+.sp-set-token .sale-price-comparison {
+  background: #e4efea;
+}
+.sp-set-token .price-move,
+.sp-set-token .price-move > span {
+  color: #08794b;
+}
+.sp-set-token .purchase-steps i {
+  border-color: #9db5ac;
+  color: #098e57;
+}
+.sp-set-token .airdrop-connectors {
+  stroke: #a9c1b7;
+}
+.sp-set-token .airdrop-connectors path:not(.airdrop-route-line) {
+  stroke: rgba(9, 142, 87, 0.42);
+}
+.sp-set-token .airdrop-route-line {
+  stroke: #8eaaa0;
+}
+.sp-set-token .airdrop-node {
+  border-color: #9db8ad;
+  background: rgba(237, 245, 241, 0.94);
+  box-shadow: none;
+}
+.sp-set-token .airdrop-node-april {
+  border-color: #098e57;
+  box-shadow:
+    0 0 0 10px rgba(9, 142, 87, 0.04),
+    0 24px 55px rgba(9, 78, 52, 0.09);
+}
+.sp-set-token .airdrop-node strong {
+  color: #08120f;
+}
+.sp-set-token .airdrop-node small {
+  color: #7a8c85;
+}
+.sp-set-token .airdrop-audience {
+  border-color: rgba(9, 142, 87, 0.2);
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 12px 30px rgba(17, 58, 43, 0.07);
+}
+.sp-set-token .airdrop-audience strong {
+  color: #18322a;
 }
 
 .sp-set-token [hidden] {
