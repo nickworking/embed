@@ -3192,12 +3192,12 @@
 }
 
 /* Restore the three Figma light sections exactly; their embedded calculator stays dark. */
-.sp-set-token .distribution-feature {
+.sp-set-token .site-shell > section.distribution-feature {
   background: #eef6f2 !important;
   color: #08120f;
 }
-.sp-set-token .presale,
-.sp-set-token .airdrop {
+.sp-set-token .site-shell > section.presale,
+.sp-set-token .site-shell > section.airdrop {
   background: #edf5f1 !important;
   color: #08120f;
 }
