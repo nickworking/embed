@@ -3095,6 +3095,10 @@
   }
 }
 
+.sp-set-token .site-shell > section,
+.sp-set-token .site-shell > footer {
+  background: transparent !important;
+}
 
 .sp-set-token [hidden] {
   display: none !important;
