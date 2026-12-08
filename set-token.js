@@ -277,8 +277,6 @@
   grid-template-columns: 1.02fr 0.98fr;
   gap: 20px;
   align-items: center;
-  border-left: 1px solid var(--line);
-  border-right: 1px solid var(--line);
 }
 .sp-set-token .hero-grid,
 .sp-set-token .final-grid {
