@@ -2637,6 +2637,145 @@
   .sp-set-token .roadmap-note {
     margin-left: 20px;
   }
+  /* Mobile readability: allow content to wrap and keep supporting text legible. */
+  .sp-set-token .token-benefit,
+  .sp-set-token .token-benefit-buyback {
+    min-height: 94px;
+    align-content: center;
+  }
+  .sp-set-token .token-benefit strong,
+  .sp-set-token .token-benefit small {
+    grid-column: 2;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .sp-set-token .token-benefit strong {
+    align-self: end;
+    font-size: 12px;
+    line-height: 1.25;
+  }
+  .sp-set-token .token-benefit small {
+    align-self: start;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+  .sp-set-token .hero-proof span,
+  .sp-set-token .hero-stats span,
+  .sp-set-token .network-pill > span:last-child,
+  .sp-set-token .distribution-number > span,
+  .sp-set-token .distribution-points span,
+  .sp-set-token .benefit-card > span,
+  .sp-set-token .process-flow article > span,
+  .sp-set-token .bar-row small,
+  .sp-set-token .formula > span,
+  .sp-set-token .burn-ring > span,
+  .sp-set-token .burn-ring small,
+  .sp-set-token .burn-copy li span,
+  .sp-set-token .status-chip,
+  .sp-set-token .sale-price-comparison span,
+  .sp-set-token .sale-price-comparison small,
+  .sp-set-token .purchase-steps span,
+  .sp-set-token .purchase-steps i,
+  .sp-set-token .calculator label,
+  .sp-set-token .treasury-transparency,
+  .sp-set-token .treasury-commitment > span,
+  .sp-set-token .treasury-panel-heading span,
+  .sp-set-token .treasury-wallet-intro > span,
+  .sp-set-token .treasury-network > span,
+  .sp-set-token .treasury-address > span,
+  .sp-set-token .treasury-governance span,
+  .sp-set-token .commitment-date span,
+  .sp-set-token .pending-terms span,
+  .sp-set-token .donut span,
+  .sp-set-token .donut small,
+  .sp-set-token .token-facts span,
+  .sp-set-token .token-facts small,
+  .sp-set-token .utility-grid article > span,
+  .sp-set-token .exchange-list span,
+  .sp-set-token .roadmap-track article > span,
+  .sp-set-token .roadmap-price small,
+  .sp-set-token .airdrop-node small,
+  .sp-set-token .airdrop-audience span,
+  .sp-set-token .faq-list button span {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+  .sp-set-token .hero-disclaimer,
+  .sp-set-token .token-output p,
+  .sp-set-token .validation,
+  .sp-set-token .calculator-note,
+  .sp-set-token .treasury-wallet-note,
+  .sp-set-token .treasury-commitment small,
+  .sp-set-token .donut-wrap > p,
+  .sp-set-token .allocation-list small,
+  .sp-set-token .roadmap-note {
+    font-size: 10px !important;
+    line-height: 1.55;
+  }
+  .sp-set-token .token-output > span,
+  .sp-set-token .calculator-value span,
+  .sp-set-token .calculator-growth span,
+  .sp-set-token .calculator-value small,
+  .sp-set-token .range-labels {
+    font-size: 9px;
+    line-height: 1.4;
+  }
+  .sp-set-token .utility-grid p,
+  .sp-set-token .treasury-commitment p,
+  .sp-set-token .treasury-allocation-item p,
+  .sp-set-token .treasury-wallet p,
+  .sp-set-token .treasury-governance p,
+  .sp-set-token .airdrop-audience strong {
+    font-size: 11px;
+    line-height: 1.55;
+  }
+  .sp-set-token .treasury-address code {
+    max-width: 100%;
+    overflow: visible;
+    font-size: 10px;
+    line-height: 1.5;
+    text-overflow: clip;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .sp-set-token .treasury-copy {
+    font-size: 10px;
+  }
+  .sp-set-token .treasury-verify {
+    white-space: normal;
+    text-align: center;
+  }
+  .sp-set-token .donut {
+    width: min(290px, 100%);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .sp-set-token .donut > div {
+    width: 61%;
+    height: 61%;
+  }
+  .sp-set-token .hero h1,
+  .sp-set-token .section-heading h2,
+  .sp-set-token .distribution-copy h2,
+  .sp-set-token .burn-copy h2,
+  .sp-set-token .presale h2,
+  .sp-set-token .exchange h2,
+  .sp-set-token .airdrop h2,
+  .sp-set-token .final-cta h2,
+  .sp-set-token .roadmap-intro h2 {
+    overflow-wrap: break-word;
+  }
+}
+
+@media (max-width: 360px) {
+  .sp-set-token .token-benefit-orbit {
+    grid-template-columns: 1fr;
+  }
+  .sp-set-token .token-benefit:last-child {
+    grid-column: auto;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
