@@ -3100,6 +3100,13 @@
   border-bottom: 0 !important;
 }
 
+/* Three alternating shade sections for reading rhythm. */
+.sp-set-token .distribution-feature,
+.sp-set-token .presale,
+.sp-set-token .roadmap {
+  background: rgba(10, 28, 23, 0.82) !important;
+}
+
 /* Harmonize sections that originally used pale panels with Webflow's dark canvas. */
 .sp-set-token .distribution-feature,
 .sp-set-token .presale,
