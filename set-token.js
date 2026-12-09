@@ -1834,20 +1834,6 @@
 .sp-set-token .roadmap .eyebrow {
   color: #098e57;
 }
-.sp-set-token .roadmap::before {
-  content: '';
-  position: absolute;
-  top: 140px;
-  right: -110px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: rgba(25, 245, 139, 0.13);
-  box-shadow:
-    0 0 0 80px rgba(25, 245, 139, 0.025),
-    0 0 0 160px rgba(25, 245, 139, 0.018);
-  pointer-events: none;
-}
 .sp-set-token .roadmap-intro {
   position: relative;
   z-index: 1;
